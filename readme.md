@@ -2,3 +2,4 @@
 ###pwd- prints the current directory path
 ###ls- will list the folder contents
 ###cd- this chnages dircetories to move between folders
+###mkdir- creates new folders
