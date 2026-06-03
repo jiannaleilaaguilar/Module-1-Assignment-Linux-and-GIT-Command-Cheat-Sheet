@@ -3,3 +3,4 @@
 ###ls- will list the folder contents
 ###cd- this chnages dircetories to move between folders
 ###mkdir- creates new folders
+###touch- creates a new blank file
