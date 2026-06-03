@@ -6,3 +6,4 @@
 ###touch- creates a new blank file
 ###rm- deletes a file permanently
 ###cp- copies files or a chosen folder
+###mv- moves or renames files and folders
