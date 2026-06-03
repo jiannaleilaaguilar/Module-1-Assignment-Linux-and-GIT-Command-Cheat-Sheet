@@ -10,4 +10,7 @@
 ###cat- displays the contents of a file in the terminal
 ###clear- this clears the terminal screen
 ###git-init- this initializes a local git repository
-###git-commit- this saves staged chnages to the history timeline of a file
+###git status-this shows the state of staged files
+###git add- stages files change to prepare for a commit
+###git commit- saves staged chnages to a history timeline
+###git-add- stages files chnages to prpeare for a commit
