@@ -10,3 +10,4 @@
 ###cat- displays the contents of a file in the terminal
 ###clear- this clears the terminal screen
 ###git-init- this initializes a local git repository
+###git-commit- this saves staged chnages to the history timeline of a file
