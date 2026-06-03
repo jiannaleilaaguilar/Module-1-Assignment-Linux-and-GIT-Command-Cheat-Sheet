@@ -4,3 +4,4 @@
 ###cd- this chnages dircetories to move between folders
 ###mkdir- creates new folders
 ###touch- creates a new blank file
+###rm- deletes a file permanently
