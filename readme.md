@@ -8,3 +8,4 @@
 ###cp- copies files or a chosen folder
 ###mv- moves or renames files and folders
 ###cat- displays the contents of a file in the terminal
+###clear- this clears the terminal screen
