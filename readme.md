@@ -9,3 +9,4 @@
 ###mv- moves or renames files and folders
 ###cat- displays the contents of a file in the terminal
 ###clear- this clears the terminal screen
+###git-init- this initializes a local git repository
